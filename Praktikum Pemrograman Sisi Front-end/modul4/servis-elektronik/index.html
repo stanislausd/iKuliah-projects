@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengajuan Servis Perangkat Elektronik</title>
+</head>
+<body>
+    <h1>Pengajuan Layanan Servis Perangkat Elektronik</h1>
+    <p>Silakan isi formulir berikut untuk mengajukan perbaikan perangkat.</p>
+
+    <form action="proses.php" method="post">
+
+        <p>
+            <label for="nama">Nama pelanggan:</label><br>
+            <input type="text" id="nama" name="nama"
+                   minlength="3" maxlength="60" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="telepon">Nomor telepon:</label><br>
+            <input type="tel" id="telepon" name="telepon"
+                   pattern="[0-9]{10,13}"
+                   title="Masukkan 10 sampai 13 digit angka" required>
+        </p>
+
+        <p>
+            <label for="jenis">Jenis perangkat:</label><br>
+            <select id="jenis" name="jenis" required>
+                <option value="">-- Pilih jenis perangkat --</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Desktop">Desktop</option>
+                <option value="Tablet">Tablet</option>
+                <option value="Smartphone">Smartphone</option>
+            </select>
+        </p>
+        <p>
+            <label for="jumlah">Jumlah perangkat:</label><br>
+            <input type="number" id="jumlah" name="jumlah"
+                   min="1" max="3" step="1" value="1" required>
+        </p>
+        <p>
+            <label for="tanggal">Tanggal pengajuan:</label><br>
+            <input type="date" id="tanggal" name="tanggal" required>
+        </p>
+        <p>Status garansi:</p>
+        <label>
+            <input type="radio" name="garansi" value="Masih berlaku" required>
+            Masih berlaku
+        </label>
+        <label>
+            <input type="radio" name="garansi" value="Sudah habis">
+            Sudah habis
+        </label>
+
+        <p>
+            <label for="keluhan">Keluhan kerusakan:</label><br>
+            <textarea id="keluhan" name="keluhan"
+                      minlength="20" maxlength="500"
+                      rows="5" cols="40" required></textarea>
+        </p>
+        <p>Layanan tambahan:</p>
+        <label>
+            <input type="checkbox" name="layanan[]" value="Penjemputan perangkat">
+            Penjemputan perangkat
+        </label><br>
+        <label>
+            <input type="checkbox" name="layanan[]" value="Konsultasi teknisi">
+            Konsultasi teknisi
+        </label>
+        <p>
+            <label>
+                <input type="checkbox" name="persetujuan" value="Ya" required>
+                Saya menyetujui pengajuan servis ini.
+            </label>
+        </p>
+        <button type="submit">Kirim</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Anggota Komunitas</title>
+</head>
+<body>
+    <h1>Pendaftaran Anggota Komunitas Bisnis</h1>
+
+    <form action="proses-latihan.php" method="post">
+        <p>
+            <label for="nama">Nama lengkap:</label><br>
+            <input type="text" id="nama" name="nama" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="telepon">Nomor telepon:</label><br>
+            <input type="tel" id="telepon" name="telepon" pattern="[0-9]{10,13}" title="Masukkan 10 sampai 13 digit angka" required>
+        </p>
+        <p>
+            <label for="tanggal">Tanggal bergabung:</label><br>
+            <input type="date" id="tanggal" name="tanggal">
+        </p>
+        <p>Status anggota:</p>
+        <label>
+            <input type="radio" name="status" value="Mahasiswa" required>
+            Mahasiswa
+        </label>
+        <label>
+            <input type="radio" name="status" value="Pelaku UMKM">
+            Pelaku UMKM
+        </label>
+        <label>
+            <input type="radio" name="status" value="Umum">
+            Umum
+        </label>
+        <p>
+            <button type="submit">Daftar</button>
+            <button type="reset">Reset</button>
+        </p>
+    </form>
+</body>
+</html>

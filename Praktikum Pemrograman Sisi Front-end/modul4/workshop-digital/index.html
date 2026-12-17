@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Workshop</title>
+</head>
+<body>
+    <h1>Pendaftaran Workshop Kewirausahaan Digital</h1>
+    <p>Silakan isi formulir berikut.</p>
+
+    <form action="proses-praktik.php" method="post">
+        <p>
+            <label for="nama">Nama lengkap:</label><br>
+            <input type="text" id="nama" name="nama" minlength="3" maxlength="60" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="jumlah">Jumlah peserta:</label><br>
+            <input type="number" id="jumlah" name="jumlah" min="1" max="5" step="1" value="1" required>
+        </p>
+        <p>
+            <label for="tanggal">Tanggal workshop:</label><br>
+            <input type="date" id="tanggal" name="tanggal" required>
+        </p>
+        <p>Kategori peserta:</p>
+        <label>
+            <input type="radio" name="kategori" value="Mahasiswa" required>
+            Mahasiswa
+        </label>
+        <label>
+            <input type="radio" name="kategori" value="Pelaku UMKM">
+            Pelaku UMKM
+        </label>
+        <label>
+            <input type="radio" name="kategori" value="Umum">
+            Umum
+        </label>
+        <p>Topik workshop yang diminati:</p>
+        <label>
+            <input type="checkbox" name="topik[]" value="Pemasaran Digital">
+            Pemasaran Digital
+        </label><br>
+        <label>
+            <input type="checkbox" name="topik[]" value="Marketplace">
+            Marketplace
+        </label><br>
+        <label>
+            <input type="checkbox" name="topik[]" value="Konten Digital">
+            Konten Digital
+        </label>
+        <p>
+            <label for="kota">Domisili:</label><br>
+            <select id="kota" name="kota" required>
+                <option value="">-- Pilih domisili --</option>
+                <option value="Yogyakarta">Yogyakarta</option>
+                <option value="Sleman">Sleman</option>
+                <option value="Bantul">Bantul</option>
+                <option value="Luar Daerah">Luar daerah</option>
+            </select>
+        </p>
+        <p>
+            <label for="catatan">Catatan atau kebutuhan khusus:</label><br>
+            <textarea id="catatan" name="catatan" maxlength="300" rows="4" cols="40"></textarea>
+        </p>
+        <p>
+            <label>
+                <input type="checkbox" name="persetujuan" value="Ya" required>
+                Saya menyetujui pendaftaran ini.
+            </label>
+        </p>
+        <button type="submit">Kirim Pendaftaran</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

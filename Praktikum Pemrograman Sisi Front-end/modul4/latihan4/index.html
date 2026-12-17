@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permintaan Konsultasi Bisnis</title>
+</head>
+<body>
+    <h1>Permintaan Konsultasi Bisnis</h1>
+
+    <form action="proses-latihan4.php" method="post">
+        <p>
+            <label for="nama">Nama pemohon:</label><br>
+            <input type="text" id="nama" name="nama" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="jenis">Jenis konsultasi:</label><br>
+            <select id="jenis" name="jenis" required>
+                <option value="">-- Pilih jenis --</option>
+                <option value="Pemasaran">Pemasaran</option>
+                <option value="Keuangan">Keuangan</option>
+                <option value="Operasional">Operasional</option>
+                <option value="Teknologi Digital">Teknologi Digital</option>
+            </select>
+        </p>
+        <p>
+            <label for="tanggal">Tanggal konsultasi yang diinginkan:</label><br>
+            <input type="date" id="tanggal" name="tanggal" required>
+        </p>
+        <p>Tingkat urgensi:</p>
+        <label>
+            <input type="radio" name="urgensi" value="Rendah" required>
+            Rendah
+        </label>
+        <label>
+            <input type="radio" name="urgensi" value="Sedang">
+            Sedang
+        </label>
+        <label>
+            <input type="radio" name="urgensi" value="Tinggi">
+            Tinggi
+        </label>
+        <p>
+            <label for="masalah">Uraian permasalahan:</label><br>
+            <textarea id="masalah" name="masalah" rows="5" cols="40" required></textarea>
+        </p>
+        <button type="submit">Kirim</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
