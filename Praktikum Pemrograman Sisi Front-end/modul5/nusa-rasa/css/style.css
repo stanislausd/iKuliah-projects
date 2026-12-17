@@ -1,0 +1,190 @@
+/* 1. Pengaturan dasar seluruh halaman */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F0FDF4; 
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* 2. Header utama */
+#header-utama {
+    background-color: #14532D; 
+    color: #FFFFFF;
+    text-align: center;
+    padding: 32px 20px;
+}
+
+#header-utama h1 {
+    margin: 4px 0;
+    font-size: 40px; 
+}
+
+#header-utama p {
+    margin: 6px 0;
+}
+
+.label-merek {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 3. Navigasi */
+.navigasi {
+    background-color: #166534; 
+    text-align: center;
+    padding: 12px;
+}
+
+.navigasi a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 14px;
+}
+
+/* 4. Area konten utama */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+/* 5. Banner promosi */
+.banner-promo {
+    background-color: #DCFCE7; 
+    border: 2px solid #86EFAC; 
+    padding: 24px;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.banner-promo h2 {
+    color: #14532D; 
+    font-size: 28px;
+    margin: 6px 0 12px;
+}
+
+.label-promo {
+    color: #166534; 
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* TAMBAHAN LATIHAN 6 LANGKAH 3: Panel Promo (border-box) */
+.panel-promo {
+    width: 400px;
+    padding: 30px;
+    border: 2px solid #B45309;
+    background-color: #FDE6C8;
+    margin-bottom: 32px;
+    box-sizing: border-box; /* Lebar total tetap 400px */
+}
+
+/* 6. Judul bagian produk */
+.judul-bagian {
+    color: #14532D; 
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.deskripsi-bagian {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #6B7280;
+}
+
+/* 7. Kartu produk */
+.kartu-produk {
+    background-color: #FFFFFF;
+    border: 2px solid #E5D5C2;
+    padding: 24px;
+    margin-bottom: 24px; 
+}
+
+.produk-unggulan {
+    background-color: #FEF3C7;
+    border: 2px solid #B45309;
+}
+
+.kartu-produk h3 {
+    color: #14532D; 
+    font-size: 22px; 
+    margin: 8px 0;
+}
+
+.kategori {
+    color: #166534; 
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.deskripsi-produk {
+    font-size: 15px; 
+    line-height: 1.7;
+    color: #4B5563;
+}
+
+.harga {
+    color: #15803D; 
+    font-size: 24px; 
+    font-weight: bold;
+    margin: 12px 0 4px;
+}
+
+.stok {
+    color: #166534; 
+    font-size: 13px;
+    border-top: 1px solid #E5E7EB;
+    padding-top: 10px;
+    margin-bottom: 0;
+}
+
+/* 8. Informasi pemesanan */
+.informasi-pemesanan {
+    background-color: #FFFFFF;
+    border: 2px solid #86EFAC; 
+    text-align: center;
+    padding: 26px 20px;
+    margin-top: 32px;
+}
+
+.informasi-pemesanan h2 {
+    color: #14532D; 
+    margin-top: 0;
+}
+
+.tombol-pesan {
+    display: inline-block;
+    background-color: #14532D; 
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 22px;
+    margin-top: 10px;
+    border: 1px solid #14532D; 
+}
+
+/* 9. Group selector */
+.banner-promo h2,
+.informasi-pemesanan h2 {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* 10. Footer */
+.footer {
+    background-color: #052E16; 
+    color: #FFFFFF;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}

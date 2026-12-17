@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FDF8F5;
+    color: #23110E;
+    line-height: 1.6;
+}
+
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+#header-utama {
+    background-color: #23110E;
+    color: #FDF8F5;
+    text-align: center;
+    padding: 36px 20px;
+    border-bottom: 4px solid #A45131;
+}
+
+#header-utama h1 {
+    margin: 4px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+#header-utama p {
+    margin: 6px 0;
+}
+
+.label-usaha {
+    color: #A45131;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navigasi {
+    background-color: #5A1C14;
+    text-align: center;
+    padding: 12px;
+}
+
+.navigasi a {
+    color: #FDF8F5;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 14px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 20px;
+}
+
+.banner-promo {
+    background-color: #E8D0C3;
+    border: 2px solid #A45131;
+    padding: 26px;
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.banner-promo h2 {
+    color: #23110E;
+    font-size: 28px;
+    margin: 6px 0 12px;
+}
+
+.label-promo {
+    color: #5A1C14;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.judul-bagian {
+    color: #23110E;
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.deskripsi-bagian {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #5A1C14;
+}
+
+.kartu-produk {
+    background-color: #FFFFFF;
+    border: 1px solid #A45131;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.kartu-produk h3 {
+    color: #23110E;
+    font-size: 22px;
+    margin: 8px 0;
+}
+
+.kategori {
+    color: #A45131;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.deskripsi-produk {
+    color: #23110E;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.harga {
+    color: #5A1C14;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 12px 0 0;
+}
+
+.tentang-kami {
+    background-color: #FFFFFF;
+    border: 1px solid #A45131;
+    padding: 26px;
+    margin-top: 36px;
+}
+
+.tentang-kami h2 {
+    color: #23110E;
+    margin-top: 0;
+}
+
+.kontak {
+    background-color: #23110E;
+    color: #FDF8F5;
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 36px;
+}
+
+.kontak h2 {
+    color: #A45131;
+    margin-top: 0;
+}
+
+.kontak p {
+    margin: 4px 0;
+}
+
+.tombol-email {
+    display: inline-block;
+    background-color: #A45131;
+    color: #FDF8F5;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 22px;
+    margin-top: 14px;
+    border: 1px solid #A45131;
+}
+
+.footer {
+    background-color: #5A1C14;
+    color: #FDF8F5;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
