@@ -1,0 +1,306 @@
+/* Langkah 5 - Dasar halaman */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Langkah 6 - Layout utama halaman */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Langkah 7 - Header */
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #245c45;
+    color: white;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.brand p {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    color: #245c45;
+    font-weight: bold;
+}
+
+/* Langkah 8 - Navigation */
+.navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.navigation a {
+    color: #444;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #245c45;
+}
+
+/* Langkah 9 - Sidebar dan main content */
+.content-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+    flex: 1;
+    padding: 25px 30px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 230px;
+    flex-shrink: 0;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.sidebar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+    color: #245c45;
+}
+
+.sidebar a {
+    color: #555;
+    font-size: 14px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background-color: #e5eee9;
+    color: #245c45;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Langkah 10 - Welcome */
+.welcome {
+    padding: 25px;
+    background-color: #e5eee9;
+    border-radius: 8px;
+}
+
+.welcome h2 {
+    margin-top: 0;
+    color: #245c45;
+}
+
+.welcome p {
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Langkah 11 - Daftar workshop */
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    margin: 0;
+}
+
+.section-heading a {
+    color: #245c45;
+    font-size: 14px;
+}
+
+.workshop-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.workshop-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1 1 220px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #e2e5e9;
+    border-radius: 8px;
+}
+
+.category {
+    display: inline-block;
+    width: fit-content;
+    padding: 6px 10px;
+    background-color: #e5eee9;
+    color: #245c45;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.workshop-card h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.workshop-card p {
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.workshop-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    font-size: 12px;
+}
+
+.workshop-info strong {
+    color: #245c45;
+}
+
+.workshop-card button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #245c45;
+    color: white;
+    cursor: pointer;
+}
+
+.workshop-card button:hover {
+    background-color: #183f30;
+}
+
+/* Langkah 12 - Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 30px;
+    background-color: #245c45;
+    color: white;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 13px;
+}
+
+/* Langkah 13 - Tampilan layar kecil */
+@media (max-width: 768px) {
+    .navigation {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .content-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .user-info {
+        align-self: flex-end;
+    }
+
+    .workshop-list {
+        flex-direction: column;
+    }
+}
+
+/* Percobaan 5 (sementara) */
+.sidebar a {
+    display: block;
+}

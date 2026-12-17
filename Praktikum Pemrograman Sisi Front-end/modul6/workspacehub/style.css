@@ -1,0 +1,346 @@
+/* Tahap 1 - Dasar halaman dan layout utama */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8F7FC;
+    color: #1F1B2E;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+}
+
+.page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Tahap 2 - Header */
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 30px;
+    background-color: #4C1D95;
+    color: white;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    background-color: #FACC15;
+    color: #4C1D95;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.brand-text h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.brand-text p {
+    margin: 3px 0 0;
+    font-size: 13px;
+    color: #FDE68A;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.user-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FACC15;
+    color: #4C1D95;
+    font-weight: bold;
+}
+
+/* Tahap 3 - Navigation */
+.navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+    padding: 14px 30px;
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #FACC15;
+}
+
+.navigation a {
+    color: #4B5563;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #6D28D9;
+}
+
+/* Tahap 4 - Sidebar dan main content */
+.content-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 25px;
+    flex: 1;
+    padding: 25px 30px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 250px;
+    flex-shrink: 0;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #E5E0F2;
+    border-radius: 10px;
+}
+
+.sidebar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    color: #4C1D95;
+}
+
+.sidebar a {
+    color: #4B5563;
+    font-size: 14px;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background-color: #EDE9FE;
+    color: #4C1D95;
+}
+
+.sidebar p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #4B5563;
+}
+
+.info-box {
+    padding: 14px;
+    background-color: #FEF9C3;
+    border-left: 4px solid #FACC15;
+    border-radius: 6px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Tahap 5 - Intro dan kartu ruang kerja */
+.intro {
+    padding: 28px;
+    background-color: #EDE9FE;
+    border-radius: 10px;
+}
+
+.intro h2 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    color: #4C1D95;
+}
+
+.intro p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.section-heading {
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #1F1B2E;
+}
+
+.space-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.space-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1 1 240px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #E5E0F2;
+    border-top: 4px solid #FACC15;
+    border-radius: 10px;
+}
+
+.space-card h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #4C1D95;
+}
+
+.space-card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.space-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    font-size: 13px;
+}
+
+.space-info strong {
+    color: #6D28D9;
+    font-size: 15px;
+}
+
+.space-card button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #6D28D9;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.space-card button:hover {
+    background-color: #4C1D95;
+}
+
+/* Tahap 6 - Footer */
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 24px 30px;
+    background-color: #2E1065;
+    color: white;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer-info p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.copyright {
+    font-weight: bold;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: #FACC15;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Tahap 7 - Tampilan tablet dan smartphone */
+@media (max-width: 768px) {
+    .navigation {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .content-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .user-info {
+        align-self: flex-end;
+    }
+
+    .content-container {
+        padding: 15px;
+    }
+
+    .space-list {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+}
